@@ -41,7 +41,7 @@ Burgemeester Oudlaan 50, Mandeville Building<br>
 
 <h5 style="font-family: 'Cinzel', serif; margin-top: 1.5rem; color: #8b6c16;"><i class="bi bi-envelope-fill text-warning"></i> Electronic Inquiries</h5>
 <p style="font-size: 0.96rem; line-height: 1.75;">
-<strong>Contact Email:</strong> <a href="mailto:paul.riesthuis@kuleuven.be" class="fw-bold" style="color: #145a46;">paul.riesthuis@kuleuven.be</a><br>
+<strong>Contact Email:</strong> <a href="mailto:riesthuis@essb.eur.nl" class="fw-bold" style="color: #145a46;">riesthuis@essb.eur.nl</a><br>
 <strong>Institutional Website:</strong> <a href="https://www.eur.nl/en/essb" target="_blank">Erasmus School of Social and Behavioural Sciences</a>
 </p>
 

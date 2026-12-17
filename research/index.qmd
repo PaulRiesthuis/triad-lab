@@ -51,7 +51,7 @@ Memory is not a static recording of past events, but an active, malleable recons
 ```{=html}
 <div class="alert alert-success mt-4 mb-0" style="font-size: 0.93rem;">
   <strong>Representative Publications:</strong> 
-  <em>The Impact of Fabrication on Recognition Memory</em> (New Ideas in Psychology / JARMAC) &bull; 
+  <em>The Impact of Fabrication on Recognition Memory</em> (New Ideas in Psychology) &bull; 
   <em>Behind the Scenes of Denial-Induced Forgetting</em> (Applied Cognitive Psychology 2025) &bull; 
   <em>Trained but Still Tricked</em> (Memory 2025) &bull; 
   <em>Still Lost in the Mall</em> (Applied Cognitive Psychology 2025).
