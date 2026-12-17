@@ -51,7 +51,7 @@ website:
         href: https://github.com/PaulRiesthuis
         aria-label: GitHub
       - icon: envelope
-        href: mailto:paul.riesthuis@kuleuven.be
+        href: mailto:riesthuis@essb.eur.nl
         aria-label: Email
         
   page-footer:
